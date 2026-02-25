@@ -1,0 +1,16 @@
+============================================================
+  ICU NURSING AGENT — DEMO PROMPTS
+  Copy-paste these into the agent one at a time
+============================================================
+
+--- PROMPT 1: explanation ---
+According to the ICU Nursing Knowledge Base, explain how elevated PEEP affects oxygenation in mechanically ventilated patients. Provide the explanation in a clinical handoff style.
+
+--- PROMPT 2: checklist ---
+Using the MIMIC-IV-FHIR demo dataset, retrieve the most recent ICU encounter for patient ID 10039708. Based on current SpO2, FiO2, MAP, heart rate, and vasopressor administration, provide a nursing assessment checklist and include an instability risk estimate.
+
+--- PROMPT 3: note_drafting ---
+Using the following ICU progress note, generate a concise clinical handoff summary and include an instability risk estimate if sufficient structured data are present: 'Patient remains intubated on FiO2 60%, SpO2 89%. MAP 58 with norepinephrine infusion. HR 112. Urine output decreased over last 4 hours.'
+
+--- PROMPT 4: other ---
+What additional data fields are available in the MIMIC-IV-FHIR demo dataset for ICU patients beyond vital signs?
